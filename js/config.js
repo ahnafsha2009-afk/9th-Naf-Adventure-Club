@@ -1,7 +1,7 @@
 
 const CONFIG = {
   
-  API_URL: "https://script.google.com/macros/s/AKfycbxe6ABqok-UKaOf_JL-2VHjPPDuz6f_lvur6PVLJm4liaY9Cbe2Lm_PHTxFbdJp4PJ8/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbwOmQoAVUiuBcJs7lhf4skNKajXd_o9t3e0pJJqOIo-K-3-rIq2wXbOUd8TnP-9u4Wg7g/exec",
 
   // Payment options shown in the registration form (placeholder numbers: replace them)
   PAYMENTS: {
