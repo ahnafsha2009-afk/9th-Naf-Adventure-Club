@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>9th National Adventure Festival 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home"><img src="images/logo.png" alt="NAF logo"><span class="grad">9th NAF Adventure Club</span></a><span class="sp"></span>
+  <a class="nl" href="#home">Home</a>
+  <a class="nl" href="#segments">Segments</a>
+  <a class="nl" href="#tickets">🎫 Tickets</a>
+  <button class="btn o" id="my" style="display:none">My Registrations</button>
+  <button class="btn" id="login">Login / Sign up</button>
+  <button class="btn o" id="logout" style="display:none">Logout</button>
+</nav>
+
+<!-- PAGE: HOME -->
+<div class="pg" id="p-home">
+  <header class="hero">
+    <small>NOTRE DAME ADVENTURE CLUB PRESENTS</small>
+    <h1><span class="grad">9th National</span><span>Adventure Festival</span><span class="grad" style="font-size:.8em">2027</span></h1>
+    <div><span class="pill">📅 26–27 March 2027</span><span class="pill">📍 Notre Dame College, Dhaka</span></div>
+    <div class="cd" id="cd"></div>
+    <a href="#segments"><button class="btn">Explore Segments</button></a>
+  </header>
+</div>
+
+<!-- PAGE: SEGMENTS -->
+<div class="pg" id="p-segments"><section>
+  <h2 class="grad">NAF Segments</h2>
+  <div class="mut">Log in first, then register for the segments you want.</div>
+  <div class="tabs"><button class="tab on" data-k="indoor">Indoor</button><button class="tab" data-k="outdoor">Outdoor</button></div>
+  <div class="grid" id="grid"></div>
+</section></div>
+
+<!-- PAGE: TICKETS -->
+<div class="pg" id="p-tickets"><section>
+  <h2 class="grad">My Tickets</h2>
+  <div class="mut">Your ticket appears here after the admin verifies your payment. You can open, print or download it.</div>
+  <div id="tgrid" style="margin-top:18px"></div>
+</section></div>
+
+<footer>© 2027 Notre Dame Outward Bound Adventure Club · 9th NAF · Dhaka</footer>
+
+<!-- MODAL: LOGIN / SIGN UP -->
+<div class="ov" id="auth"><div class="box">
+  <button class="ic x" data-close>✕</button>
+  <h3 class="grad" id="at">Welcome back</h3>
+  <form id="f">
+    <div id="su">
+      <input id="nm" placeholder="Full name" autocomplete="name">
+      <input id="in" placeholder="College / Institution">
+      <input id="ph" placeholder="Phone number" autocomplete="tel">
+    </div>
+    <input id="em" type="email" placeholder="Email" autocomplete="email" required>
+    <input id="pw" type="password" placeholder="Password (min 6 characters)" required>
+    <div class="err" id="er"></div>
+    <button class="btn full" id="sb">Login</button>
+  </form>
+  <div class="sw" id="swt"></div>
+</div></div>
+
+<!-- MODAL: SEGMENT REGISTRATION -->
+<div class="ov" id="reg"><div class="box">
+  <button class="ic x" data-close>✕</button>
+  <h3 class="grad" id="rt">Register</h3>
+  <form id="rf">
+    <input id="rn" placeholder="Full name" required>
+    <input id="ri" placeholder="College / Institution name" required>
+    <input id="rp" placeholder="Phone number" required>
+    <input id="re" type="email" placeholder="Email" readonly>
+    <input id="rw" placeholder="WhatsApp number" required>
+    <div class="mut" style="margin-top:8px">Choose payment method</div>
+    <div class="pm" id="pm">
+      <button type="button" class="tab on" data-p="bkash">Pay with bKash</button>
+      <button type="button" class="tab" data-p="nagad">Pay with Nagad</button>
+    </div>
+    <input id="rx" placeholder="Payment Transaction ID" required>
+    <p class="note">⚠ Please send the registration fee <b id="rfee"></b> via <b id="rm"></b> to <b id="rnum"></b> and enter the Transaction ID above. Your registration is confirmed only after the payment is verified.</p>
+    <div class="err" id="rer"></div>
+    <button class="btn full" id="rs">Submit registration</button>
+  </form>
+</div></div>
+
+<!-- MODAL: MY REGISTRATIONS -->
+<div class="ov" id="dash"><div class="box">
+  <button class="ic x" data-close>✕</button>
+  <h3 class="grad">My Registrations</h3>
+  <div id="list"></div>
+  <p class="note">Your ticket will be emailed to you as soon as the admin verifies your payment, and it also appears under 🎫 Tickets. This page updates automatically.</p>
+</div></div>
+
+<!-- MODAL: UPLOAD (verified participants) -->
+<div class="ov" id="up"><div class="box">
+  <button class="ic x" data-close>✕</button>
+  <h3 class="grad">Upload your files</h3>
+  <p class="mut">Any file type, any size. Your files go straight to the NAF organizers.</p>
+  <label class="btn full" for="uf" style="display:block;text-align:center">＋ Choose files</label>
+  <input id="uf" type="file" multiple hidden>
+  <div id="ul"></div>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tickets.js"></script>
+</body>
+</html>
